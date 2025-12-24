@@ -1,0 +1,145 @@
+:root {
+  --primary-teal: #26A69A;
+  --primary-orange: #F5A623;
+  --primary-blue: #3F51B5;
+  --bg-light: #F8FAFC;
+  --text-dark: #1E293B;
+  --text-muted: #64748B;
+}
+
+html {
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  overflow: hidden;
+  height: 100%;
+}
+
+/* Smooth scroll container */
+.scroll-container {
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  height: 100%;
+}
+
+/* Background Waves */
+.bg-waves {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F1F5F9 100%);
+  overflow: hidden;
+}
+
+.bg-waves::before,
+.bg-waves::after {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  top: -150%;
+  left: -50%;
+  background: radial-gradient(circle, rgba(38, 166, 154, 0.05) 0%, transparent 70%);
+  border-radius: 40%;
+  animation: wave 20s infinite linear;
+}
+
+.bg-waves::after {
+  top: -160%;
+  left: -40%;
+  background: radial-gradient(circle, rgba(245, 166, 35, 0.05) 0%, transparent 70%);
+  animation: wave 25s infinite linear;
+  animation-delay: -5s;
+}
+
+@keyframes wave {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-teal);
+}
+
+/* Utility Classes */
+.text-primary-teal {
+  color: var(--primary-teal);
+}
+
+.bg-primary-teal {
+  background-color: var(--primary-teal);
+}
+
+.border-primary-teal {
+  border-color: var(--primary-teal);
+}
+
+.text-primary-orange {
+  color: var(--primary-orange);
+}
+
+.bg-primary-orange {
+  background-color: var(--primary-orange);
+}
+
+.border-primary-orange {
+  border-color: var(--primary-orange);
+}
+
+.text-primary-blue {
+  color: var(--primary-blue);
+}
+
+.bg-primary-blue {
+  background-color: var(--primary-blue);
+}
+
+.border-primary-blue {
+  border-color: var(--primary-blue);
+}
+
+.shadow-soft {
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+}
+
+.shadow-teal {
+  box-shadow: 0 10px 20px -5px rgba(38, 166, 154, 0.3);
+}
+
+.shadow-orange {
+  box-shadow: 0 10px 20px -5px rgba(245, 166, 35, 0.3);
+}
+
+.shadow-blue {
+  box-shadow: 0 10px 20px -5px rgba(63, 81, 181, 0.3);
+}

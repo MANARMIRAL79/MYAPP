@@ -1,0 +1,8 @@
+{
+  "name": "Edura - Educational Management System",
+  "description": "A comprehensive educational management platform for teachers, parents, and administrators with advanced features for attendance, evaluation, and communication.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
